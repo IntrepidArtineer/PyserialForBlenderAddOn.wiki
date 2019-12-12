@@ -1,5 +1,7 @@
-1. Use an Arduino to set the value of Custom Properties in Blender
-2. Use these Properties in Driver* Sets for controlling thing in Blender
-3. Make sure it's easy to set up Sets of Drivers for the purposes that premake sets of sensors might be used for (
+1. Read N potentiometer values with arduino, where "N" is an Arbitrary Number
+2. Send the values for any given moment as required in the form of a line of numbers separated by " " (a space character) over a serial port
+3. Receive and Decode the data received with pyserial in Blender
+4. Assign the valued decoded to their proper Property in the List of Serial Properties
 
-*The word "Driver" here refers to the Blender term
+Demonstration:
+1. Use the custom properties in Drivers to control the bones of a model?
