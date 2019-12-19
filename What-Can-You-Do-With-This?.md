@@ -5,7 +5,7 @@ Given that Blender has gone many many years without a proper pyserial add-on ena
 4. Create a diy 3d scanner
 5. Rapidly explore protype designs that would utilize serial communications.
 6. Create a diy 3D mouse that meets personalized design criteria (size, shape, ergonomics, sensors used, etc)
-7. Create game that uses both Blender's Game mode and also physical devices. Perhaps an AR pinbal machine?
+7. Create game that uses both Blender's Game mode and also physical devices. Perhaps an AR pinball machine?
 8. Create AR works of animated art. Perhhaps an AR Music Box with animated mechatronic figures and AR special effects?
 9. Enable the creation of the modular device kit mentioned in item #1, except with the addition of motors to enable the devices to take desired poses automatically so the user can more easily modify pre-existing poses.
 10. Enable a more natural control over the creation of models, not unlike a sculptor controlling clay. Maybe with bone chains moved around a model as needed and reading from a set of physical sensors?
