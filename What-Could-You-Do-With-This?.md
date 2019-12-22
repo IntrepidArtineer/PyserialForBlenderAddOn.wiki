@@ -10,3 +10,4 @@ Given that Blender has gone many many years without a proper pyserial add-on ena
 9. Enable the creation of the modular device kit mentioned in item #1, except with the addition of motors to enable the devices to take desired poses automatically so the user can more easily modify pre-existing poses.
 10. Enable a more natural control over the creation of models, not unlike a sculptor controlling clay. Maybe with bone chains moved around a model as needed and reading from a set of physical sensors?
 11. Control line segments for 2D faces on 3D models.
+12. Animate a model in Blender (using a serial port connected physical doll), then export the animation to SFM
