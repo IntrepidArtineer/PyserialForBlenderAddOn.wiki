@@ -13,3 +13,4 @@ Design Criteria:
 
 News:
 12/18/19 - Added this page. Still hoping to find a real dev with actual experience.
+12/30/19 - Got the python code to accept an arbitrary number of sensor values (sparated by spaces) sent over serial from an arduino. Except it only scans once and stores the values into properties that the user can access. Will work on Using Modal Operators to enable continuous Reading of values that were sent by serial port.
