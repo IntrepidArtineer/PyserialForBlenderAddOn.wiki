@@ -1,0 +1,1 @@
+1. The python code can get an arbitrary number of values from the predesignated serial port. But it does not scan continuously, it only scans once. For now. (12/30/19)
