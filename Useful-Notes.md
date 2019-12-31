@@ -1,0 +1,1 @@
+1. It's possible that having the Arduino programming gui's Serial Monitor thing open while trying to run the python/blender code/addon vauses an error (shown in the Blender console? window) claiming the port isn't open. Advice: Don't have the monitor open when trying to run the addon.
