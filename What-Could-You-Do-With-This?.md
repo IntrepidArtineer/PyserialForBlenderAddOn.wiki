@@ -12,3 +12,4 @@ Given that Blender has gone many many years without a proper pyserial add-on ena
 11. Control line segments for 2D faces on 3D models.
 12. Animate a model in Blender (using a serial port connected physical doll), then export the animation to SFM
 13. Use things other than an actual, physical arduino to send serial data to do things. Like a virtual arduino, or a VR interface, or an actual soundboard. As long as it can send serial data somehow, there's no reason you couldn't use it.
+14. Use a flattened physical interface to control a stylized, flat character design. Like paper puppetry, because not every puppet needs to be an action figure.
